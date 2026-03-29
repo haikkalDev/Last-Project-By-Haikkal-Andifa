@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify By Haikkal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="utama">
+        <div class="kiri">
+            <div class="tengah1">
+                <div class="atas1">
+                   <div class="wpw">
+                    <h3>🏠   Home</h3>
+                   </div>
+                   <div class="wps">
+                    <h3>🔎   Serch</h3>
+                   </div>
+                   <div class="pwp">
+                    <h3>📻   Radio</h3>
+                   </div>
+                </div>
+                <hr>
+                <div class="tengah2">
+                    <div class="tengah3">
+                        <div class="atas2">
+                            <h3>Top 5 Song</h3>
+                        </div>
+                        <div class="bawah">
+                            <p onclick="pilihlagu(0)">1.  Adele - Rolling in the deep</p>
+                            <p onclick="pilihlagu(1)">2.  Adele - Love in the dark</p>
+                            <p onclick="pilihlagu(2)">3.  Adele - Skyfall</p>
+                            <p onclick="pilihlagu(3)">4.  Adele - All i ask</p>
+                            <p onclick="pilihlagu(4)">5.  Bruno Mars - It will rain</p>
+                        </div>
+                        <div class="new">
+                            <h3>Top Album</h3>
+                        </div>
+                        <div class="pla">
+                            <img style="border: 2px solid yellow;" src="data:image/jpeg;base64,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" alt="">
+                        </div>
+                        <div class="bw">
+                            <img style="border: 2px solid silver;" src="https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/25/6d/95/256d95ea-c58c-074d-b6f1-18f5cb4e6b96/075679956293.jpg/1200x630bb.jpg" alt="">
+                            <img style="border: 2px solid white;" src="https://upload.wikimedia.org/wikipedia/id/9/9c/Hopes_and_Fears.jpg" alt="">
+                        </div>
+                        <div class="wawd">
+                            <div class="bul">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="tengah">
+            <div class="oen">
+                <div class="te">
+                    <div class="ki">
+                        <input type="text" placeholder="  Cari Music">
+                    </div>
+                    <div class="ka">
+                        <div class="ko">
+                            <h4 style="color: black;">H</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="lw">
+                    <div class="kir">
+                        <div class="ll">
+
+                        </div>
+                    </div>
+                    <div class="kan">
+                        <div class="at">
+                            <h5>Playlist</h5>
+                        </div>
+                        <div class="lag">
+                            <h1 id="judul">undefind</h1>
+                        </div>
+                        <div class="an">
+                            <h3>Now playing : <span id="now-playing"></span></h3>
+                        </div>
+                        <div class="dow">
+                            <div class="lp">
+                                <p style="color: black;">Download</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="laas">
+                    <div class="x">
+                        <h4>No</h4>
+                    </div>
+                    <div class="c">
+                        <h4>Title</h4>
+                    </div>
+                    <div class="l">
+                        <h4>Artist</h4>
+                    </div>
+                    <div class="aw">
+                        <h4>Album</h4>
+                    </div>
+                    <div class="lpw">
+                        <h4>Waktu</h4>
+                    </div>
+                </div>
+                <div class="kow">
+                       <table>
+                        <tr>
+                            <th>No</th>
+                            <th>Title</th>
+                            <th>Artist</th>
+                            <th>Album</th>
+                            <th>Waktu</th>
+                        </tr>
+                        <tr onclick="pilihlagu(0)">
+                            <td>1.</td>
+                            <td>Rolling In The Deep</td>
+                            <td>Adele</td>
+                            <td>Rolling In The Deep</td>
+                            <td>3:53</td>
+                        </tr>
+                        <tr onclick="pilihlagu(1)">
+                            <td>2.</td>
+                            <td>Love In The Dark</td>
+                            <td>Adele</td>
+                            <td>Love In The Dark</td>
+                            <td>4:37</td>
+                        </tr>
+                        <tr onclick="pilihlagu(2)">
+                            <td>3.</td>
+                            <td>Skyfall</td>
+                            <td>Adele</td>
+                            <td>Skyfall</td>
+                            <td>4:54</td>
+                            
+                        </tr>
+                        <tr onclick="pilihlagu(3)">
+                            <td>4.</td>
+                            <td>All I Ask</td>
+                            <td>Adele</td>
+                            <td>All I Ask</td>
+                            <td>4:33</td> 
+                        </tr>
+                        <tr onclick="pilihlagu(4)">
+                            <td>5.</td>
+                            <td>It Will Rain</td>
+                            <td>Bruno Mars</td>
+                            <td>It Will Rain</td>
+                            <td>4:25</td>
+                        </tr>
+                        <tr onclick="pilihlagu(5)">
+                            <td>6.</td>
+                            <td>Just The Way You Are</td>
+                            <td>Bruno Mars</td>
+                            <td>Just The Way You Are</td>
+                            <td>4:25</td>
+                        </tr>
+                        <tr onclick="pilihlagu(6)">
+                            <td>7.</td>
+                            <td>Leave The Door Open</td>
+                            <td>Bruno Mars</td>
+                            <td>Leave The Door Open</td>
+                            <td>4:07</td>
+                        </tr>
+                        <tr onclick="pilihlagu(7)">
+                            <td>8.</td>
+                            <td>Somewhere Only We Know</td>
+                            <td>Keane</td>
+                            <td>Somewhere Only We Know</td>
+                            <td>3:55</td>
+                        </tr>
+                        <tr onclick="pilihlagu(8)">
+                            <td>9.</td>
+                            <td>Let Her Go</td>
+                            <td>Passenger</td>
+                            <td>Let Her Go</td>
+                            <td>4:12</td>
+                        </tr>
+                        <tr onclick="pilihlagu(9)">
+                            <td>10.</td>
+                            <td>The Shade</td>
+                            <td>Rex Orange County</td>
+                            <td>The Shade</td>
+                            <td>3:00</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="pu">
+                    <div class="k">
+                         <audio src="" id="audioPlayer" controls></audio>
+                    </div>
+                        <div class="loss">
+                            <div class="k2">
+                        <button onclick="prevSong()">Prev</button>
+                    </div>
+                    <div class="la">
+                         <button onclick="pauseSong()">Play/Pause</button>
+                    </div>
+                    <div class="pw">
+                        <button onclick="stopSong()">Stop</button>
+                    </div>
+                    <div class="las">
+                         <button onclick="nextSong()">Next</button>
+                    </div>
+                    <div class="p">
+                        <button onclick="ulangi()">Repeat : Off</button>
+                        </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+        <div class="kanan">
+            <div class="lpa">
+                <div class="lpau">
+                    <div class="lirik" id="lirik">
+                        <h2></h2>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        const audioPlayer = document.getElementById("audioPlayer");
+        const lirik = document.getElementById("lirik");
+        const btnUlangi = document.querySelector("button[onclick='ulangi()']")
+        let isRepeat = false;
+
+        const lagu = [
+            {
+                src: 'Adele - Rolling in the Deep (Official Music Video) [rYEDA3JcQqw].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!',
+                judul: ''
+            },
+            {
+                src: 'Adele - Love In The Dark (Live At Weekends With Adele) ( HQ VINYL AUDIO) [-us6lWADDWQ].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'Adele - Skyfall (Lyrics) [c9pfKovn9lA].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'All I Ask - Adele (Lyrics) 🎵 [T9hDKZfSeqw].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'Bruno Mars - It Will Rain (Official Music Video) [W-w3WfgpcGg].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'Bruno Mars - Just The Way You Are (Official Music Video) [LjhCEhWiKXk].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'Bruno Mars, Anderson .Paak, Silk Sonic - Leave the Door Open [Official Video] [adLGHcj_fmA].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'Keane - Somewhere Only We Know (Official Music Video) [Oextk-If8HQ].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'Passenger - Let Her Go [Lyrics_Vietsub] [VcWqTV7bswY].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            },
+            {
+                src: 'Rex Orange County - THE SHADE (Lyrics) [XwRlsNpJgD0].mp3',
+                lirik: 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis corrupti voluptate dolorum perspiciatis omnis quos, expedita provident aliquam, possimus soluta aspernatur sapiente odio aperiam et voluptas corporis neque eum veritatis tenetur laboriosam suscipit blanditiis itaque? Autem in porro at iure adipisci, perspiciatis debitis, voluptate sit praesentium animi voluptatum suscipit nesciunt reprehenderit obcaecati, facilis iste consectetur beatae maiores vero est? Sunt optio eaque esse magni porro totam sequi fuga saepe veniam, quibusdam quae magnam inventore hic iure ipsam qui doloremque omnis est nostrum necessitatibus soluta consequuntur quo. Molestias nulla ipsam, pariatur aspernatur eligendi hic est quo assumenda labore adipisci amet! Quos totam ducimus consequatur doloremque reprehenderit vitae temporibus officiis distinctio nesciunt, quam similique corporis nulla. Dolores cupiditate eveniet eius adipisci illum eligendi nesciunt temporibus! Assumenda nostrum dolores soluta quae. In consectetur veritatis dolore, doloremque maiores aut voluptatum officia corporis, amet ut fugit debitis iusto quasi obcaecati sunt nulla sint neque assumenda quis, exercitationem hic similique! Quisquam perspiciatis quia doloremque magni minus itaque cumque nam nulla autem ratione hic vero laudantium, architecto neque ea voluptas soluta iste repellendus ipsa officiis mollitia molestiae. Modi pariatur autem distinctio, iure quidem facere. Soluta maxime veniam, eum, illum impedit facere optio veritatis at porro eligendi perspiciatis!'
+            }
+        ]
+
+        let laguindex = 0;
+        const nowPlaying = document.getElementById("now-playing")
+
+        function loadSong(index){
+            laguindex = index;
+            audioPlayer.pause();
+            audioPlayer.src = lagu[index].src;
+            audioPlayer.load();
+            audioPlayer.play();
+            lirik.innerText = lagu[index].lirik;
+            judu
+        }
+
+        function pauseSong(){
+            if(audioPlayer.pause){
+                audioPlayer.play();
+            }else{
+                audioPlayer.pause();
+            }
+        }
+
+        function stopSong(){
+            audioPlayer.pause();
+            audioPlayer.currentTime = 0;
+        }
+
+        function nextSong(){
+            laguindex = (laguindex + 1) % lagu.length;
+            loadSong(laguindex);
+        }
+
+        function prevSong(){
+            laguindex = (laguindex - 1 +lagu.length) % lagu.length;
+            loadSong(laguindex);
+        }
+
+        function pilihlagu(index){
+            loadSong(index);
+        }
+
+        function ulangi(){
+            isRepeat = !isRepeat;
+            btnUlangi.innerText = isRepeat ? "Repeat On" : "Repeat Off";
+        }
+
+        function loadSong (index){
+            laguindex = index
+            audioPlayer = pause();
+            audioPlayer.src = lagu[index].src;
+            audioPlayer.load();
+            audioPlayer.play();
+            lirik.innerText = lagu[index].lirik;
+            judul.innerText = lagu[index].judul;
+        }
+
+        audioPlayer.addEventListener('ended',function(){
+            if(isRepeat){
+                audioPlayer.currentTime = 0;
+                audioPlayer.play();
+            }else{
+                nextSong();
+            }
+        })
+    </script>
+</body>
+</html>

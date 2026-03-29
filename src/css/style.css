@@ -1,0 +1,1496 @@
+    * {
+        padding: 0;
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        scroll-behavior: smooth;
+    }
+
+    /* Chatgpt Ai : Untuk mendapatkan kode warna prompt : berikan kode warna pada gambar ini */
+    .header-container {
+        width: 100%;
+        height: 80vh;
+        background-image:
+            linear-gradient(rgba(125, 108, 220, 0.7), rgba(135, 115, 245, 0.7)),
+            url("../img/background-img.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+
+    .navbar-container {
+        width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .atom-logo-container {
+        width: 40%;
+        height: 13vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .atom-logo-container h1 {
+        font-family: "Orbitron", sans-serif;
+        color: white;
+    }
+
+    .link-navbar-container {
+        width: 60%;
+        height: 13vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2%;
+    }
+
+    .link-navbar-container a {
+        font-family: "Montserrat", sans-serif;
+        color: white;
+        text-decoration: none;
+        font-size: 13px;
+    }
+
+    .link-navbar-container a:hover {
+        text-decoration: underline;
+        color: white;
+    }
+
+    .profile-container {
+        width: 100%;
+        height: 66vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .profile {
+        width: 60%;
+        height: 30vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .profile-ilustrasion-container {
+        width: 25%;
+        height: 30vh;
+    }
+
+    .photo-profile {
+        width: 90%;
+        height: 175px;
+        border-radius: 100px;
+        background-color: rgba(125, 108, 220);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .photo-profile img {
+        width: 95%;
+        height: 165px;
+        border-radius: 100px;
+    }
+
+    .name-container {
+        width: 60%;
+        height: 20vh;
+        margin-top: 40px;
+        transition: 0.3s;
+    }
+
+    .name-container h2 {
+        font-family: "Raleway", sans-serif;
+        color: white;
+        font-size: 35px;
+    }
+
+    .name-container p {
+        margin-top: 20px;
+    }
+
+    .social-icons ion-icon {
+        font-size: 20px;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+        transform: translateY(3px);
+    }
+
+    /* Chatgpt Ai : Untuk memberbesar icon ketika di hover, prompt : berikan kode untuk memperbesar icon */
+    .social-icons ion-icon:hover {
+        transform: scale(1.3);
+        filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.6));
+    }
+
+    .background-who-container {
+        width: 100%;
+        height: 60vh;
+        background-color: rgb(247, 247, 247);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .who-container {
+        width: 80%;
+        height: 55vh;
+        display: flex;
+        justify-content: center;
+        margin-top: 60px;
+    }
+
+    .description-who-container {
+        width: 70%;
+        height: 55vh;
+    }
+
+    .progress-container {
+        width: 30%;
+        height: 55vh;
+    }
+
+    .judul-who {
+        width: 100%;
+        height: 8vh;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
+
+    .judul-who h2 {
+        font-family: "Raleway", sans-serif;
+        color: rgba(125, 108, 220);
+        font-size: 42px;
+    }
+
+    .description-who {
+        height: 8vh;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
+
+    .description-who p {
+        font-family: "Raleway", sans-serif;
+        font-size: 22px;
+    }
+
+    .lorem-description {
+        width: 100%;
+        height: 18vh;
+    }
+
+    .lorem-description p {
+        font-size: 13px;
+        color: gray;
+    }
+
+    .icon-contact {
+        width: 100%;
+        height: 6vh;
+    }
+
+    .progress {
+        width: 100%;
+        height: 12vh;
+    }
+
+    .presentation {
+        width: 100%;
+        height: 4vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .progress-line {
+        width: 100%;
+        height: 5vh;
+    }
+
+    .proline {
+        width: 100%;
+        height: 2vh;
+        background-color: gainsboro;
+        border-radius: 5px;
+    }
+
+    .proline-fill {
+        width: 0%;
+        height: 100%;
+        background-color: rgba(125, 108, 220);
+        border-radius: 5px;
+        transition: width 1.8s ease-in-out;
+    }
+
+    .service-container {
+        width: 100%;
+        height: 90vh;
+    }
+
+    .service-header {
+        width: 100%;
+        height: 18vh;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .service-header h2 {
+        font-family: "Raleway", sans-serif;
+        font-size: 40px;
+        color: rgba(125, 108, 220);
+    }
+
+    .service-header p {
+        font-size: 22px;
+    }
+
+    .service-card-container {
+        width: 100%;
+        height: 45vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2%;
+    }
+
+    .service-card {
+        width: 30%;
+        height: 40vh;
+        background-color: white;
+        box-shadow: 0 0 10px gainsboro;
+    }
+
+    .ilustration-service {
+        width: 100%;
+        height: 25vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .ilustration-service img {
+        height: 100%;
+    }
+
+    .judul-service {
+        width: 100%;
+        height: 6vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: rgba(125, 108, 220);
+    }
+
+    .judul-service p {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+    }
+
+    .deskripsi-service {
+        width: 90%;
+        height: 8vh;
+        text-align: center;
+        margin-left: 14px;
+    }
+
+    .portfolio-card {
+        position: relative;
+        min-width: 96%;
+        height: 50vh;
+        border: 1px solid gray;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+
+    .portfolio-card img {
+        height: 100%;
+        width: 100%;
+    }
+
+    .judul-portofolio {
+        width: 100%;
+        height: 10vh;
+        margin-top: 180px;
+        text-align: center;
+    }
+
+    /* Overlay */
+    .portfolio-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        opacity: 0;
+        transition: 0.4s ease;
+        text-align: center;
+    }
+
+    .portfolio-card:hover .portfolio-overlay {
+        opacity: 1;
+    }
+
+    .portfolio-card:hover img,
+    .portfolio-card:hover video {
+        transform: scale(1.1);
+    }
+
+    /* Buttons */
+    .portfolio-buttons {
+        margin-top: 10px;
+    }
+
+    .btn {
+        padding: 8px 15px;
+        margin: 5px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 14px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn.code {
+        background: rgba(125, 108, 220);
+        color: white;
+    }
+
+    .btn.web {
+        background: white;
+        color: rgba(125, 108, 220);
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+    }
+
+    /* Ai untuk carousel */
+    .carousel-container {
+        width: 100%;
+        height: 130vh;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    .carousel-wrapper {
+        width: 90%;
+        overflow: hidden;
+    }
+
+    .carousel-track {
+        display: flex;
+        transition: transform 0.5s ease;
+    }
+
+    .slide {
+        min-width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 30px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        color: rgba(125, 108, 220);
+    }
+
+    .left {
+        left: 10px;
+    }
+
+    .right {
+        right: 10px;
+    }
+
+    .judul-portofolio h2 {
+        font-weight: 600;
+        color: rgba(125, 108, 220);
+        font-family: "Raleway", sans-serif;
+        font-size: 40px;
+    }
+
+    .judul-portofolio p {
+        font-family: "Raleway", sans-serif;
+        font-size: 18px;
+    }
+
+    .portfolio-card video {
+        width: 100%;
+        height: 58vh;
+        transform: translateY(-29px);
+    }
+
+    .client {
+        width: 100%;
+        height: 40vh;
+        background-color: rgb(247, 247, 247);
+    }
+
+    .client-header {
+        width: 100%;
+        height: 15vh;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+    }
+
+    .client-header h2 {
+        font-weight: 700;
+        color: rgba(125, 108, 220);
+        font-family: "Raleway", sans-serif;
+        font-size: 40px;
+        word-spacing: 5px;
+    }
+
+    .client-logo {
+        width: 100%;
+        height: 17vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3%;
+    }
+
+    .client-logo img {
+        height: 150%;
+    }
+
+    .portofolio-story {
+        width: 100%;
+        height: 130vh;
+    }
+
+    .write-container {
+        width: 100%;
+        height: 80vh;
+        background-color: rgb(247, 247, 247);
+        margin-top: 240px;
+    }
+
+    .write-header {
+        width: 100%;
+        height: 15vh;
+        text-align: center;
+        transform: translateY(40px);
+    }
+
+    .write-header h2 {
+        font-weight: 700;
+        color: rgba(125, 108, 220);
+        font-family: "Raleway", sans-serif;
+        font-size: 40px;
+        word-spacing: 5px;
+    }
+
+    .write-header p {
+        font-family: "Raleway", sans-serif;
+        font-size: 18px;
+    }
+
+    .write-card-container {
+        width: 100%;
+        height: 50vh;
+        margin-top: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2%;
+    }
+
+    .write-card {
+        width: 27%;
+        height: 50vh;
+        background-color: white;
+        box-shadow: 0 0 10px gainsboro;
+    }
+
+    .write-ilustration {
+        width: 100%;
+        height: 30vh;
+        display: flex;
+        justify-content: end;
+        align-items: end;
+    }
+
+    .write-ilustration button {
+        width: 25%;
+        height: 6vh;
+        background-color: transparent;
+        border: 2px solid white;
+        border-radius: 20px;
+        color: white;
+        margin: 10px;
+        font-size: 11px;
+    }
+
+    .write-judul {
+        width: 100%;
+        height: 7vh;
+        display: flex;
+        justify-content: start;
+        align-items: end;
+        margin-left: 9px;
+    }
+
+    .write-description {
+        width: 90%;
+        height: 14vh;
+        text-align: start;
+        margin-left: 9px;
+        margin-top: 7px;
+    }
+
+    .write-judul p {
+        font-weight: 500;
+        font-size: 14px;
+    }
+
+    .write-description p {
+        font-size: 13px;
+        color: gray;
+    }
+
+    .write-ilustration.satu {
+        background-image: url(../img/pexels-olia-danilevich-4974912.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .write-ilustration.dua {
+        background-image: url(../img/pexels-nietjuhart-796602.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .write-ilustration.tiga {
+        background-image: url(../img/pexels-evie-shaffer-1259279-3496992.jpg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .write-ilustration button:hover {
+        cursor: pointer;
+    }
+
+    .header-portofolio-story {
+        width: 100%;
+        height: 15vh;
+        text-align: center;
+        margin-top: 48px;
+    }
+
+    .header-portofolio-story h2 {
+        font-weight: 700;
+        color: rgba(125, 108, 220);
+        font-family: "Raleway", sans-serif;
+        font-size: 44px;
+        word-spacing: 5px;
+    }
+
+    .header-portofolio-story p {
+        font-family: "Raleway", sans-serif;
+        font-size: 20px;
+        margin-top: 12px;
+    }
+
+    .story-container {
+        width: 100%;
+        height: 156vh;
+    }
+
+    .award-container {
+        width: 100%;
+        height: 55.4vh;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+    }
+
+    .background-award {
+        width: 100%;
+        height: 35vh;
+        background-color: rgba(125, 108, 220);
+        margin-bottom: 185px;
+    }
+
+    .award-background {
+        width: 80%;
+        height: 32vh;
+        background-color: white;
+        box-shadow: 0 0 10px gainsboro;
+        transform: translate(140px, 60px);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3%;
+    }
+
+    .story {
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .company-story-container {
+        width: 30%;
+        height: 100vh;
+    }
+
+    .company-line-container {
+        width: 100%;
+        height: 20vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 8px;
+    }
+
+    .line-story-container {
+        width: 3%;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .description-story-container {
+        width: 30%;
+        height: 100vh;
+    }
+
+    .line-story {
+        width: 6%;
+        height: 90vh;
+        background-color: gray;
+    }
+
+    .circle-line-satu {
+        width: 800%;
+        height: 3vh;
+        border-radius: 50px;
+        background-color: white;
+        border: 2px solid gray;
+        transform: translate(-10px, 27px);
+    }
+
+    .circle-line-dua {
+        width: 800%;
+        height: 3vh;
+        border-radius: 50px;
+        background-color: white;
+        border: 2px solid gray;
+        transform: translate(-10px, 185px);
+    }
+
+    .circle-line-tiga {
+        width: 800%;
+        height: 3vh;
+        border-radius: 50px;
+        background-color: white;
+        border: 2px solid gray;
+        transform: translate(-10px, 345px);
+    }
+
+    .company {
+        width: 40%;
+        height: 20vh;
+    }
+
+    .company.satu {
+        margin-bottom: 50px;
+        transform: translateX(-20px);
+    }
+
+    .company.dua {
+        margin-bottom: 50px;
+        transform: translateX(-20px);
+    }
+
+    .company.tiga {
+        margin-bottom: 40px;
+        transform: translateX(-20px);
+    }
+
+    .company.tiga img {
+        height: 120%;
+    }
+
+    .company img {
+        height: 140%;
+    }
+
+    .line-company {
+        width: 55%;
+        height: 0.3vh;
+        background-color: gray;
+    }
+
+    .company-line-container.dua {
+        margin-top: 63px;
+    }
+
+    .company-line-container.tiga {
+        margin-top: 63px;
+    }
+
+    .line-company.other {
+        height: 0.35vh;
+    }
+
+    .description-story {
+        width: 100%;
+        height: 25vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .description-story.satu {
+        margin-top: 50px;
+    }
+
+    .description-story.dua {
+        margin-top: 32px;
+    }
+
+    .description-story.tiga {
+        margin-top: 36px;
+    }
+
+    .arrow-container {
+        width: 10%;
+        height: 25vh;
+    }
+
+    .arrow-container p {
+        font-size: 28px;
+    }
+
+    .description-history {
+        margin-top: 13px;
+        width: 90%;
+        height: 20vh;
+    }
+
+    .description-history p {
+        font-size: 13px;
+        color: gray;
+        font-weight: 700;
+        font-family: "Raleway", sans-serif;
+    }
+
+    .description-history h2 {
+        font-size: 15px;
+        font-family: "Raleway", sans-serif;
+        color: rgba(125, 108, 220);
+        margin-top: 10px;
+    }
+
+    .description-history span {
+        font-size: 12px;
+    }
+
+    .award {
+        width: 25%;
+        height: 25vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .award-ilustration {
+        width: 50%;
+        height: 25vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .award-description {
+        width: 50%;
+        height: 25vh;
+        text-align: start;
+        margin-top: 40px;
+    }
+
+    .award-ilustration img {
+        height: 40%;
+        transform: translateX(9px);
+    }
+
+    .award-description h1 {
+        color: rgba(125, 108, 220);
+    }
+
+    .award-description p {
+        font-size: 15px;
+    }
+
+    .contact-container {
+        width: 100%;
+        height: 115vh;
+    }
+
+    .write-header-contact {
+        width: 100%;
+        height: 17vh;
+        text-align: center;
+        margin-top: 30px;
+        line-height: 1.8;
+    }
+
+    .write-header-contact h2 {
+        font-weight: 700;
+        color: rgba(125, 108, 220);
+        font-family: "Raleway", sans-serif;
+        font-size: 40px;
+        word-spacing: 5px;
+    }
+
+    .write-header-contact p {
+        font-family: "Raleway", sans-serif;
+        font-size: 18px;
+    }
+
+    .description-contact-container {
+        width: 100%;
+        height: 11vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .description-contact {
+        width: 70%;
+        height: 7vh;
+        text-align: center;
+    }
+
+    .description-contact p {
+        font-size: 13px;
+        color: gray;
+    }
+
+    .contact {
+        width: 100%;
+        height: 55vh;
+        display: flex;
+        justify-content: center;
+    }
+
+    .contact-column {
+        width: 70%;
+        height: 70vh;
+    }
+
+    .small-column {
+        width: 100%;
+        height: 10vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .small-column input {
+        width: 49%;
+        height: 6vh;
+        box-shadow: 0 0 2px gainsboro;
+        border: none;
+    }
+
+    .textarea-container {
+        width: 100%;
+        height: 30vh;
+    }
+
+    .textarea-container textarea {
+        width: 100%;
+        height: 30vh;
+        border: 1px solid gray;
+        box-shadow: 0 0 2px gainsboro;
+        border: none;
+    }
+
+    .textarea-container textarea::placeholder {
+        padding: 10px;
+    }
+
+    .send-button-container {
+        width: 100%;
+        height: 12vh;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
+
+    .button-container {
+        width: 10%;
+        height: 7vh;
+        background-color: rgba(125, 108, 220);
+        border-radius: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .button-container p {
+        color: white;
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+    .contact-description-container {
+        width: 100%;
+        height: 25vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact-description {
+        width: 80%;
+        height: 17vh;
+        border: 1px solid rgb(225, 225, 225);
+        display: flex;
+        justify-content: center;
+    }
+
+    .phone-description {
+        width: 33%;
+        height: 17vh;
+        border-right: 1px solid rgb(225, 225, 225);
+    }
+
+    .phone-description p {
+        padding: 20px;
+    }
+
+    .email-description {
+        width: 34%;
+        height: 17vh;
+        border-right: 1px solid rgb(225, 225, 225);
+    }
+
+    .email-description p {
+        padding: 20px;
+    }
+
+    .address-description {
+        width: 33%;
+        height: 17vh;
+    }
+
+    .address-description p {
+        padding: 20px;
+    }
+
+    #description {
+        transform: translateY(-35px);
+        color: rgba(125, 108, 220, 0.7);
+        font-weight: 500;
+        font-size: 14px;
+    }
+
+    .maps {
+        width: 100%;
+        height: 40vh;
+    }
+
+    .maps iframe {
+        width: 100%;
+        height: 40vh;
+    }
+
+    .meeting-background {
+        width: 100%;
+        height: 40vh;
+        background-image:
+            linear-gradient(rgba(20, 16, 40, 0.7), rgba(44, 10, 236, 0.7)),
+            url("../img/pexels-soumil-kumar-4325-735911.jpg");
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .meeting-header {
+        width: 40%;
+        height: 15vh;
+        text-align: center;
+    }
+
+    .meeting-header h2 {
+        font-size: 32px;
+        font-family: "Raleway", sans-serif;
+        word-spacing: 5px;
+        color: white;
+        font-weight: 200;
+    }
+
+    .meeting-header span {
+        font-size: 32px;
+        font-family: "Raleway", sans-serif;
+        word-spacing: 5px;
+        color: white;
+        font-weight: 900;
+    }
+
+    .email-input {
+        width: 50%;
+        height: 7vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1%;
+    }
+
+    .email-input input::placeholder {
+        padding-left: 10px;
+    }
+
+    .email-input input {
+        width: 50%;
+        height: 6vh;
+    }
+
+    .email-input button {
+        width: 20%;
+        height: 6.7vh;
+        background-color: yellow;
+        color: rgba(44, 10, 236, 0.7);
+        border: none;
+        border-radius: 3px;
+        font-weight: 600;
+    }
+
+    .footer-background {
+        width: 100%;
+        height: 10vh;
+        background-color: rgba(125, 108, 220, 0.7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15%;
+    }
+
+    .footer-background p {
+        color: white;
+        font-size: 14px;
+    }
+
+    .logo-footer {
+        width: 20%;
+        height: 8vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .logo-footer p {
+        font-size: 19px;
+        color: white;
+    }
+
+    @media(max-width:700px) {
+        .profile {
+            flex-wrap: wrap;
+            height: 55vh;
+        }
+
+        .profile-ilustrasion-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .name-container {
+            width: 100%;
+            text-align: center;
+        }
+
+        .photo-profile {
+            width: 70%;
+            height: 30vh;
+        }
+
+        .background-who-container {
+            height: 110vh;
+        }
+        .judul-who{
+            margin-left: 50px;
+        }
+
+        .who-container {
+            flex-wrap: wrap;
+            height: 100vh;
+        }
+
+        .description-who-container {
+            width: 100%;
+            height: 40vh;
+        }
+
+        .profile-container {
+            width: 100%;
+        }
+
+        .progress-line {
+            width: 100%;
+        }
+
+        .progress-container {
+            width: 100%;
+        }
+
+        .progress {
+            width: 20%;
+            width: 100%;
+        }
+
+        .service-header h2 {
+            font-size: 32px;
+        }
+
+        .service-card-container {
+            flex-wrap: wrap;
+            height: 150vh;
+        }
+
+        .service-card {
+            width: 90%;
+        }
+
+        .service-container {
+            height: 300vh;
+        }
+
+        .judul-portofolio h2 {
+            font-size: 32px;
+        }
+
+        /* .carousel-track{
+            border: 2px solid red;
+            width: 100%;
+            height: 200vh;
+        }
+        .slide{
+            width: 100%;
+            height: 200vh;
+            border: 2px solid red;
+            flex-direction: column;
+        } */
+        .portfolio-card {
+            width: 45%;
+        }
+
+        .slide {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            height: 200vh;
+        }
+
+        .carousel-wrapper {
+            width: 100%;
+            height: 200vh;
+        }
+
+        .carousel-track {
+            width: 100%;
+            height: 200vh;
+        }
+
+        .carousel-container {
+            width: 100%;
+            height: 200vh;
+            margin-left: 10px;
+        }
+
+        .left {
+            left: 3px;
+        }
+
+        .client {
+            width: 100%;
+            height: 120vh;
+        }
+
+        .client-logo {
+            width: 100%;
+            flex-direction: column;
+            height: 90vh;
+        }
+
+        .client-logo img {
+            width: 30%;
+            height: 100%;
+        }
+
+        .client-header {
+            width: 100%;
+        }
+
+        .client-header h2 {
+            font-size: 30px;
+        }
+
+        .story-container {
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        .story {
+            width: 100%;
+        }
+
+        .company-story-container {
+            width: 100%;
+        }
+
+        .line-story-container {
+            width: 100%;
+        }
+
+        .description-story-container {
+            width: 100%;
+            margin-right: 30px;
+        }
+
+        .description-history {
+            margin-left: 10px;
+        }
+
+        .description-story {
+            height: 40vh;
+        }
+
+        .company.satu {
+            height: 70%;
+        }
+
+        .company.dua {
+            height: 70%;
+        }
+
+        .company.tiga {
+            height: 70%;
+        }
+
+        .circle-line-satu {
+            width: 350%;
+        }
+
+        .circle-line-dua {
+            width: 350%;
+        }
+
+        .circle-line-tiga {
+            width: 350%;
+        }
+
+        .line-company {
+            display: none;
+        }
+
+        .award-background {
+            width: 90%;
+            transform: translate(24px, 330px);
+            height: 20vh;
+        }
+
+        .award-container {
+            height: 76vh;
+        }
+
+        .background-award {
+            height: 20vh;
+        }
+
+        .portofolio-story {
+            height: 157vh;
+        }
+
+        .link-navbar-container {
+            display: none;
+        }
+
+        .award {
+            flex-direction: column;
+        }
+
+        .award-ilustration {
+            height: 15vh;
+            margin-left: 15px;
+            margin-top: 20px;
+        }
+
+        .award-description {
+            height: 19vh;
+            width: 100%;
+            text-align: center;
+            transform: translateY(-50px);
+        }
+
+        .award-description p {
+            font-size: 10px;
+        }
+
+        .write-card-container {
+            width: 100%;
+            flex-wrap: wrap;
+        }
+
+        .write-card {
+            width: 90%;
+            margin-top: 30px;
+        }
+
+        .write-container {
+            height: 200vh;
+        }
+
+        .write-ilustration button {
+            width: 100%;
+        }
+
+        .write-header-contact {
+            width: 100%;
+            height: 10vh;
+            line-height: 1.5;
+        }
+
+        .write-header-contact h2 {
+            font-size: 28px;
+        }
+
+        .description-contact {
+            height: 10vh;
+        }
+
+        .small-column {
+            width: 100%;
+        }
+
+        .contact-column {
+            width: 90%;
+        }
+
+        .button-container {
+            width: 100%;
+        }
+
+        .contact-description {
+            width: 90%;
+            flex-wrap: wrap;
+        }
+
+        .phone-description,
+        .email-description,
+        .address-description {
+            width: 100%;
+            border: 1px solid gray;
+        }
+
+        .contact-container {
+            height: 140vh;
+        }
+
+        .meeting-header {
+            width: 90%;
+        }
+
+        .email-input {
+            width: 100%;
+        }
+
+        .email-input button {
+            width: 30%;
+            height: 6.3vh;
+        }
+
+        .footer-background p {
+            font-size: 12px;
+        }
+
+        .logo-footer {
+            width: 100%;
+        }
+    }
+@media(max-width:667px){
+    .write-header-contact{
+        height: 12vh;
+    }
+    .description-contact-container{
+        height: 19vh;
+        align-items: start;
+    }
+    .meeting-header{
+        height: 13vh;
+    }
+    .meeting-header h2{
+        font-size: 29px;
+    }
+    .meeting-header span{
+        font-size: 29px;
+    }
+    .description-story{
+        height: 45vh;
+    }
+    .portofolio-story{
+        height: 170vh;
+    }
+    .award-container{
+        height: 95vh;
+    }
+    .award-background{
+        transform: translate(20px ,380px);
+    }
+    .judul-portofolio{
+        margin-bottom: 40px;
+        padding-bottom: 30px;
+    }
+    .service-header h2{
+        font-size: 34px;
+    }
+    .description-who-container{
+        text-align: center;
+        height: 55vh;
+    }
+    .icon-contact{
+        height: 30vh;
+        margin-top: 80px;
+    }
+    .contact-container{
+        height: 150vh;
+    }
+    .photo-profile{
+        width: 90%;
+    }
+    .photo-profile img{
+        height: 28vh;
+    }
+}

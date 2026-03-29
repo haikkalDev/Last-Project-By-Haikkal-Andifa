@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <script src="script.js"></script>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar{
+            width: 100%;
+            height: 10vh;
+            background-color: red;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .bkg{
+            width: 30%;
+            height: 60vh;
+            background-color: red;
+            margin-top: 100px;
+            transform: translate(118%, -15%);
+            border-radius: 10px;
+
+        }
+        .todo{
+            width: 100%;
+            height: 15vh;
+            display: flex;
+            justify-content: center;
+            align-items: end;
+            margin-right: 20px;
+        }
+        .todo input{
+            width: 150%;
+            text-align: center;
+            height: 5vh;
+            border-radius: 10px;
+            border: 2px solid gray;
+            transform: translateX(-19%);
+        }
+        .ket{
+            width: 100%;
+            height: 12vh;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1>Todo List</h1>
+    </div>
+    <div class="bkg">
+        <div class="todo">
+    <form id="form">
+        <input type="text" class="input" id="input" placeholder="Enter your todo" autocomplete="off">
+        
+        <ul class="todos" id="todos"></ul>
+    </form>
+    </div>
+    <div class="ket">
+        <small style="width: fit-content;">Left click to toggle completed. <br> Right click to delete todo</small>
+    </div>
+    </div>
+</body>
+</html> 

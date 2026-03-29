@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="nav">
+            <div class="kiri">
+                <div class="bungkus-kiri">
+                    <h1 style="color: yellow;">JSTV</h1>
+                    <h2 style="color: yellow;">TV Show</h2>
+                    <h2 style="color: yellow;">Movie</h2>
+                    <h2 style="color: yellow;">Video</h2>
+                </div>
+            </div>
+        </div>
+        <div class="bungkus-elemen">
+            <div class="kiri2">
+                <div class="film">
+                    <div class="kotak-film">
+                        <img src="" alt="" id="img">
+                    </div>
+                </div>
+                <div class="bawah-film">
+                    <p style="background-color: yellow; border-radius: 5px; border: 2px solid gray;">👎👎</p>
+                    <p style="background-color: yellow; border-radius: 5px; border: 2px solid gray;">👎</p>
+                    <p style="background-color: yellow; border-radius: 5px; border: 2px solid gray;">👍</p>
+                    <p style="background-color: yellow; border-radius: 5px; border: 2px solid gray;">👍👍</p>
+                </div>
+            </div>
+            <div class="tengah">
+                <div class="tengah2">
+                    <div class="judul">
+                        <h3 id="juduls">Judul Film</h3>
+                    </div>
+                    <div class="bawah-judul">
+                        <div class="tonton">
+                            <h3>Tonton</h3>
+                        </div>
+                        <div class="download">
+                            <h3>Download</h3>
+                        </div>
+                    </div>
+                    <div class="sinopsis">
+                        <div class="tulisan-sinopsis">
+                            <h3>Sinopsis</h3>
+                        </div>
+                        <div class="bungkus-kotak">
+                        <div class="kotak-sinopsis">
+                            <div class="kotak4">
+                                <p id="sinopsis"></p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="kanan">
+                <div class="kotak-tiket">
+                    <div class="bungk">
+                        <div class="atasko">
+                        <p>Pilih Film</p>
+                    </div>
+                    <div class="vawwah">
+                <select name="" id="film">
+                    <option value="">--Daftar Film--</option>
+                    <option value="film1">The Conjuring - Last Rites</option>
+                    <option value="film2">Exit 8</option>
+                    <option value="film3">The Long Walk</option>
+                    <option value="film4">The Shadow Edge</option>
+                    <option value="film5">Lintrik</option>
+                    <option value="film6">Siccin 8</option>
+                    <option value="film7">Sore</option>
+                    <option value="film8">Sukma</option>
+                    <option value="film9">Gereja Setan</option>
+                    <option value="film10">Pencarian Terakhir</option>
+                </select>
+                    </div>
+                    <div class="bbb">
+
+                    </div>
+                    <div class="harg">
+                        <p>Harga</p>
+                    </div>
+                    <div class="kotkharga">
+                        <div class="kokt">
+                            <p id="harga">0</p>
+                        </div>
+                    </div>
+                    <div class="gi">
+                        <p>Jumlah tiket</p>
+                    </div>
+                    <div class="lp">
+                        <input type="number" id="j_tiket">
+                    </div>
+                    <div class="lw">
+                        <button onclick="hitung()">Hitung</button>
+                    </div>
+                    <div class="lwa">
+                        <p>Total bayar : <span id="bayar">0</span></p>
+                    </div>
+                    <div class="lwpa">
+                        <div class="bay">
+                            <h3>Bayar</h3>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <script>
+        let selectElement = document.getElementById('film');
+        let imgElement = document.getElementById('img');
+
+        selectElement.addEventListener("change", function(){
+            let selectValue = selectElement.value;
+
+            if(selectValue === "film1"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/09/d0545098-3653-48aa-97c5-9effa0587fdf.webp'
+                harga = 50000;
+                sinopsis = ''
+            }else if(selectValue === "film2"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/09/1963833488675266560.jpg'
+                harga = 54000;
+                sinopsis = 'Hanya jika aturan-itu dipatuhi, dia bisa keluar melalui Exit 8. Namun jika sekali pun ia melewatkan sesuatu yang aneh, bahkan satu, ia akan kembali ke titik awal dan harus memulai lagi.'
+                juduls = 'hasd'
+            }
+            else if(selectValue === "film3"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/09/1955112567231823872.jpg'
+                harga = 54000;
+                sinopsis = 'Ada kompetisi tahunan yang disebut The Long Walk, di mana para peserta (“Walkers”) harus berjalan dengan kecepatan minimal tertentu—jika melambat, mereka akan dieksekusi.'
+            }else if(selectValue === "film4"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/08/5ee42165-da27-4087-abdc-9076a9b7b6ed.webp'
+                harga = 54000;
+                sinopsis = 'Penjahat utamanya adalah “Shadow” (Tony Leung Ka-fai) yang dulu dikenal sebagai kriminal hebat, dan kejahatan-nya sekarang melibatkan teknologi tinggi dan rencana perampokan maju. Wong harus bekerja lagi dan menggabungkan metode lama dan baru untuk mengidentifikasi anggota kelompok itu dan menggagalkan rencana mereka.'
+            }else if(selectValue === "film5"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/08/1952590436530995200.jpg'
+                harga = 54000;
+                sinopsis = 'Tokoh utama adalah Sari (Karina Icha), wanita dari Banyuwangi yang lelah dengan kehidupan malamnya dan memendam harapan untuk mendapatkan kembali cinta pertamanya, Rendy (Akbar Nasdar), yang sekarang sudah menikah dengan sahabatnya sendiri, Nilam.'
+            }else if(selectValue === "film6"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/09/0fffb725-a264-4efb-abfa-2ad377fec3cc.webp'
+                harga = 54000;
+                sinopsis = 'Karena dorongan dari istrinya, Fatih memutuskan untuk merawat ibunya dengan menaruhnya di panti jompo. Keputusan ini dibuat karena tekanan psikologis dan konflik dalam rumah tangga.'
+            }else if(selectValue === "film7"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/07/d8b1ece7-68b4-4958-a74b-e3925d63b475.webp'
+                harga = 54000;
+                sinopsis = 'Sore datang membawa misi penting: dia ingin membantu Jonathan berubah — mengoreksi kebiasaan hidup Jonathan agar masa depan mereka bersama tidak bernasib buruk.'
+            }else if(selectValue === "film8"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/09/1949688808089935872.jpg'
+                harga = 54000;
+                sinopsis = 'Di rumah baru mereka terdapat ruang rahasia yang menyimpan sebuah cermin kuno. Setelah itu, keanehan-keanehan dan teror mulai muncul, terutama yang berkaitan dengan cermin tersebut.'
+            }else if(selectValue === "film9"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/09/cf917755-3b92-4712-a98c-cc87dd3c8ebf.webp'
+                harga = 54000;
+                sinopsis = 'https://asset.tix.id/wp-content/uploads/2025/09/cf917755-3b92-4712-a98c-cc87dd3c8ebf.webp'
+            }else if(selectValue === "film10"){
+                imgElement.src = 'https://asset.tix.id/wp-content/uploads/2025/08/6b0d4ff8-101c-41e2-aaec-cd588dd837b3.webp'
+                harga = 54000;
+                sinopsis = 'Ayahnya, Tito, karena hilangnya Sita berubah jadi pribadi yang dingin dan berjarak. Ketika Dru berusia 17 tahun, dia nekat kembali ke Gunung Sarangan bersama teman dan pacarnya untuk mencari ibunya.'
+            } 
+            document.getElementById('harga').textContent = harga;
+            document.getElementById('sinopsis').textContent = sinopsis;
+        });
+        function hitung(){
+            let j_tiket = parseFloat(document.getElementById('j_tiket').value);
+            document.getElementById('bayar').textContent = "Rp" + harga * j_tiket;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="utama">
+    <div class="isi">
+        <div class="atas">
+            <div class="tengah">
+                <p>📅</p>
+                <h3>Calculator</h3>
+            </div>
+        </div>
+        <div class="bawahh">
+            <div class="tengah1">
+                <h2>≡ Standard ♂️</h2>
+                <h1 style="font-size: 29px;">🕒</h1>
+            </div>
+        </div>
+        <div class="bawah">
+            <input type="text" id="result" readonly>
+        </div>
+        <div class="mr">
+            <div class="mp">
+                <p>MC</p>
+                <p>MR</p>
+                <p>M+</p>
+                <p>M-</p>
+                <p>MS</p>
+                <p>M⏑</p>
+            </div>
+        </div>
+        <div class="atas2">
+            <div class="tenngah">
+                <div class="kotak1">
+                    <h3>%</h3>
+                </div>
+                <div class="kotak1">
+                    <h3>CE</h3>
+                </div>
+                <div class="kotak1">
+                    <button class="clear">C</button>
+                </div>
+                <div class="kotak1">
+                    <h3>B</h3>
+                </div>
+            </div>
+        </div>
+            <div class="atas2">
+            <div class="tenngah">
+                <div class="kotak1">
+                    <h3>1/x</h3>
+                </div>
+                <div class="kotak1">
+                    <h3>x2</h3>
+                </div>
+                <div class="kotak1">
+                    <h3>2x</h3>
+                </div>
+                <div class="kotak1">
+                    <button class="operator">/</button>
+                </div>
+            </div>
+        </div>
+         <div class="atas2">
+            <div class="tenngah">
+                <div class="kotak1">
+                    <button class="number">7</button>
+                </div>
+                <div class="kotak1">
+                    <button class="number">8</button>
+                </div>
+                <div class="kotak1">
+                    <button class="number">9</button>
+                </div>
+                <div class="kotak1">
+                    <button class="operator">*</button>
+                </div>
+            </div>
+        </div>
+         <div class="atas2">
+            <div class="tenngah">
+                <div class="kotak1">
+                    <button class="number">4</button>
+                </div>
+                <div class="kotak1">
+                    <button class="number">5</button>
+                </div>
+                <div class="kotak1">
+                    <button class="number">6</button>
+                </div>
+                <div class="kotak1">
+                    <button class="operator">-</button>
+                </div>
+            </div>
+        </div>
+         <div class="atas2">
+            <div class="tenngah">
+                <div class="kotak1">
+                    <button class="number">1</button>
+                </div>
+                <div class="kotak1">
+                    <button class="number">2</button>
+                </div>
+                <div class="kotak1">
+                    <button class="number">3</button>
+                </div>
+                <div class="kotak1">
+                    <button class="operator">+</button>
+                </div>
+            </div>
+        </div>
+         <div class="atas2">
+            <div class="tenngah">
+                <div class="kotak1">
+                    <button class="number">+/-</button>
+                </div>
+                <div class="kotak1">
+                    <button class="number">0</button>
+                </div>
+                <div class="kotak1">
+                    <button class="decimal">.</button>
+                </div>
+                <div class="kotak1">
+                    <button class="operator" style="background-color: pink;">=</button>
+                </div>
+            </div>
+        </div>
+    </div>
+   </div>
+
+    <script>
+        const buttonEL = document.querySelectorAll("button")
+        const inputFieldEL = document.getElementById("result")
+
+        for(let i = 0; i < buttonEL.length; i++){
+            buttonEL[i].addEventListener("click", () =>{
+                const buttonValue = buttonEL[i].textContent;
+                if(buttonValue === "C"){
+                    clearResult();
+                }else if(buttonValue === "="){
+                    calculateResult();
+                }else{
+                    appendvalue(buttonValue);
+                }
+            })
+        }
+        function clearResult(){
+            inputFieldEL.value = ""
+        }
+
+        function calculateResult(){
+            inputFieldEL.value = eval(inputFieldEL.value)
+        }
+        function appendvalue(buttonValue){
+            inputFieldEL.value += buttonValue;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Carousel</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 10vh;
+            background-color: maroon;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+        }
+
+        .kiri h3 {
+            color: white;
+        }
+
+        .kanan {
+            display: flex;
+            gap: 10%;
+        }
+
+        .kanan h3 {
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .kanan h3:hover {
+            text-decoration: underline;
+        }
+
+        #carousel {
+            position: relative;
+            width: 100%;
+            height: 90vh;
+            overflow: hidden;
+            margin: auto;
+        }
+
+        #carousel-bks {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            width: 100%;
+            height: 100%;
+        }
+
+        .slide {
+            min-width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        #prev, #next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.4);
+            color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            font-size: 24px;
+            border-radius: 50%;
+            z-index: 99;
+            transition: background 0.3s;
+        }
+
+        #prev:hover, #next:hover {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+
+        #prev {
+            left: 20px;
+        }
+
+        #next {
+            right: 20px;
+        }
+        .dots {
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 100;
+        }
+
+        .dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .dot.active {
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="kiri">
+            <h3>Store.app</h3>
+        </div>
+        <div class="kanan">
+            <h3>Home</h3>
+            <h3>Product</h3>
+            <h3>Gallery</h3>
+        </div>
+    </div>
+
+    <div id="carousel">
+        <button id="prev">⏮️</button>
+
+        <div id="carousel-bks">
+            <img class="slide" src="Screenshot 2025-10-28 073906.png" alt="">
+            <img class="slide" src="Screenshot 2025-10-28 073917.png" alt="">
+            <img class="slide" src="Screenshot 2025-10-28 073933.png" alt="">
+        </div>
+
+        <button id="next">⏭️</button>
+        <div class="dots" id="dots"></div>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll(".slide");
+        const bks = document.getElementById("carousel-bks");
+        const nextBtn = document.getElementById("next");
+        const prevBtn = document.getElementById("prev");
+
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            bks.style.transform = `translateX(-${index * 100}%)`;
+        }
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            showSlide(currentIndex);
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(currentIndex);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,458 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.utama{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.kiri{
+    width: 25%;
+    height: 100vh;
+    background-color: rgb(59, 59, 59);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to right, rgb(13, 29, 252) , rgb(108, 201, 255));
+}
+.tengah{
+    width: 60%;
+    height: 100vh;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: radial-gradient(circle, rgb(13, 29, 252), rgb(108, 201, 255), rgb(226, 248, 226));
+}
+.kanan{
+    width: 25%;
+    height: 100vh;
+    background-color: rgb(59, 59, 59);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to right, rgb(13, 29, 252) , rgb(108, 201, 255));
+}
+.tengah1{
+    width: 90%;
+    height: 90vh;
+}
+.atas1{
+    width: 100%;
+    height: 18vh;
+}
+.wpw{
+    width: 100%;
+    height: 6vh;
+    color: white;
+}
+.wpw:hover{
+    width: 90%;
+    height: 6vh;
+    background-color: rgb(101, 101, 101);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-radius: 5px;
+}
+.wps:hover{
+    width: 90%;
+    height: 6vh;
+    background-color: rgb(101, 101, 101);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-radius: 5px;
+}
+.pwp:hover{
+    width: 90%;
+    height: 6vh;
+    background-color: rgb(101, 101, 101);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border-radius: 5px;
+}
+.wps{
+    width: 100%;
+    height: 6vh;
+    color: white;
+}
+.pwp{
+    width: 100%;
+    height: 6vh;
+    color: white;
+}
+.tengah2{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tengah3{
+    width: 100%;
+    height: 25vh;
+}
+.atas2{
+    width: 100%;
+    height: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.bawah{
+    width: 100%;
+    height: 21vh;
+    color: white;
+}
+.bawah p:hover{
+    width: 90%;
+    height: 3.8vh;
+    background-color: gray;
+    border-radius: 5px;
+    text-align: center;
+}
+.new{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.pla{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pla img{
+    width: 50%;
+    height: 20vh;
+    border-radius: 3px;
+}
+.bw{
+    width: 100%;
+    height: 23vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.bw img{
+    width: 45%;
+    height: 20vh;
+    border-radius: 3px;
+}
+.wawd{
+    width: 100%;
+    height: 12vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.oen{
+    width: 95%;
+    height: 100vh;
+}
+.te{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-between;
+}
+.ki{
+    width: 30%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ka{
+    width: 20%;
+    height: 6vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    color: white;
+    gap: 8%;
+    margin-top: 10px;
+}
+.ki input{
+    width: 99%;
+    height: 5vh;
+    border: none;
+    border-radius: 5px;
+}
+.ko{
+    width: 30%;
+    height: 6vh;
+    border-radius: 80%;
+    background-color: rgb(165, 0, 165);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lw{
+    width: 100%;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kir{
+    width: 40%;
+    height: 35vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.ll{
+    width: 90%;
+    height: 33vh;
+    background-color: white;
+    border-radius: 5px;
+}
+.kan{
+    width: 60%;
+    height: 35vh;
+}
+.at{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: white;
+}
+.lag{
+    width: 100%;
+    height: 13vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: white;
+}
+.an{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    color: white;
+}
+.dow{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.lp{
+    width: 30%;
+    height: 6vh;
+    background-color: rgb(67, 243, 67);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lp:hover{
+    background-color: rgb(136, 254, 136);
+}
+.laas{
+    width: 100%;
+    height: 2vh;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    color: white;
+}
+.x{
+    width: 10%;
+    height: 2vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.c{
+    width: 20%;
+    height: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.l{
+    width: 35%;
+    height: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.aw{
+    width: 22%;
+    height: 2vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lpw{
+    width: 13%;
+    height: 2vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.kow{
+    width: 100%;
+    height: 36vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    overflow: scroll;
+}
+.kow::-webkit-scrollbar{
+    display: none;
+}
+.kow table{
+    color: white;
+    border-radius: 5px;
+    width: 100%;
+    text-align: center;
+}
+.ko td{
+    width: 100%;
+    height: 100vh;
+}
+.pu{
+    width: 100%;
+    height: 20vh;
+    margin-top: 0px;
+}
+.k{
+    width: 100%;
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.k2{
+    width: 15%;
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.la{
+    width: 15%;
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pw{
+    width: 15%;
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.las{
+    width: 15%;
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.p{
+    width: 15%;
+    height: 11vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.k audio{
+    width: 100%;
+    height: 10vh;
+}
+.k2 button{
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+}
+.k2 button:hover{
+    background-color: black;
+    color: white;
+}
+.la button{
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+}
+.la button:hover{
+    background-color: black;
+    color: white;
+}
+.pw button{
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+}
+.pw button:hover{
+    background-color: black;
+    color: white;
+}
+.las button{
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+}
+.las button:hover{
+    background-color: black;
+    color: white;
+}
+.p button{
+    width: 80%;
+    border-radius: 5px;
+    border: none;
+}
+.p button:hover{
+    background-color: black;
+    color: white;
+}
+.lpa{
+    width: 92%;
+    height: 90vh;
+    background-color: white;
+    border-radius: 5px;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.lpau{
+    width: 90%;
+    height: 85vh;
+    overflow: scroll;
+}
+.lpau::-webkit-scrollbar{
+    display: none;
+}
+.loss{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Suhu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="utama">
+     <h1 style="color: white;">Function Suhu</h1>
+
+    <p>Masukkan Suhu</p>
+    <input type="number" id="suhu"><br><br>
+
+    <p>Dari</p>
+    <select id="dari">
+        <option value="C">Celsius</option>
+        <option value="R">Reamur</option>
+        <option value="F">Fahrenheit</option>
+        <option value="K">Kelvin</option>
+    </select>
+
+    <p>Ke</p>
+    <select id="ke">
+        <option value="C">Celsius</option>
+        <option value="R">Reamur</option>
+        <option value="F">Fahrenheit</option>
+        <option value="K">Kelvin</option>
+    </select>
+
+    <p>Hasil : <span id="hasil"></span></p>
+
+    <button onclick="hitung()">Hitung</button>
+   </div>
+
+    <script>
+        function hitung(){
+            let suhu = parseFloat(document.getElementById("suhu").value);
+            let dari = document.getElementById("dari").value;
+            let ke = document.getElementById("ke").value;
+            let hasil;
+
+            // ubah ke Celsius dulu
+            if(dari == "C"){
+                hasil = suhu;
+            } else if(dari == "R"){
+                hasil = suhu * 5/4;
+            } else if(dari == "F"){
+                hasil = (suhu - 32) * 5/9;
+            } else if(dari == "K"){
+                hasil = suhu - 273;
+            }
+
+            // dari Celsius ke tujuan
+            if(ke == "C"){
+                hasil = hasil;
+            } else if(ke == "R"){
+                hasil = hasil * 4/5;
+            } else if(ke == "F"){
+                hasil = (hasil * 9/5) + 32;
+            } else if(ke == "K"){
+                hasil = hasil + 273;
+            }
+
+            document.getElementById("hasil").innerText = hasil.toFixed(2);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,318 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nav{
+    width: 100%;
+    height: 13vh;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background-color: black;
+}
+.kiri{
+    width: 50%;
+    height: 13vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.bungkus-kiri{
+    width: 100%;
+    height: 13vh;
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    align-items: center;
+}
+.bungkus-kiri h2:hover{
+    width: 30%;
+    height: 8vh;
+    border: 2px solid yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+.bungkus-elemen{
+    width: 100%;
+    height: 86vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kiri2{
+    width: 30%;
+    height: 86vh;
+}
+.tengah{
+    width: 40%;
+    height: 86vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kanan{
+    width: 30%;
+    height: 86vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.film{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kotak-film{
+    width: 80%;
+    height: 65vh;
+    background-color: yellow;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kotak-film img{
+    width: 97%;
+    height: 64vh;
+    border-radius: 5px;
+}
+.bawah-film{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+.tengah2{
+    width: 100%;
+    height: 82vh;
+}
+.judul{
+    width: 100%;
+    height: 10vh;
+}
+.bawah-judul{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+}
+.tonton{
+    width: 30%;
+    height: 8vh;
+    background-color: yellow;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.download{
+    width: 20%;
+    height: 8vh;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sinopsis{
+    width: 100%;
+    height: 50vh;
+}
+.tulisan-sinopsis{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.bungkus-kotak{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+.kotak-sinopsis{
+    width: 90%;
+    height: 40vh;
+    border-radius: 5px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kotak-tiket{
+    width: 90%;
+    height: 82vh;
+    background-color: yellow;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kotak4{
+    width: 95%;
+    height: 35vh;
+}
+.atasko{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+.vawwah{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.vawwah select{
+    width: 100%;
+    text-align: center;
+    height: 6vh;
+    border-radius: 5px;
+}
+.bbb{
+    width: 100%;
+    height: 5vh;
+}
+.harg{
+    width: 100%;
+    height: 6vh;
+    font-size: 18px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.kotkharga{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.kokt{
+    width: 100%;
+    height: 6vh;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bungk{
+    width: 90%;
+    height: 80vh;
+}
+.gi{
+    width: 100%;
+    height: 6vh;
+    font-size: 18px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.lp{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.lw{
+    width: 100%;
+    height: 6vh;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lwa{
+    width: 100%;
+    height: 7vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.lp input{
+    width: 100%;
+    text-align: center;
+    height: 6vh;
+    border-radius: 5px;
+    border: none;
+    outline: white;
+}
+.lw button{
+    width: 40%;
+    height: 5vh;
+    background-color: white;
+    border: none;
+}
+.lw button:hover{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.lwpa{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bay{
+    width: 80%;
+    height: 7vh;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bay:hover{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+@media(max-width:667px){
+    .nav{
+        width: 100%;
+    }
+    .kiri{
+        width: 100%;
+    }
+    .bungkus-kiri{
+        width: 100%;
+        font-size: 10px;
+    }
+    .bungkus-elemen{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .kiri2{
+        width: 100%;
+    }
+    .tengah{
+        width: 100%;
+    }
+    .kanan{
+        width: 100%;
+    }
+    .bungkus-kotak{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+}

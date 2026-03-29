@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8 September 2025</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="atas">
+        <h1>Rumah Sakit Indonesia Raya</h1>
+    </div>
+    <div class="bawah">
+        <div class="tengah">
+            <div class="kotak">
+                <div class="atas-kotak">
+                    <h2>Counter 1</h2>
+                </div>
+                <div class="number">
+                    <h1 id="number">D0</h1>
+                </div>
+                <div class="bawah-kotak"> 
+                    <button id="minus" onclick="kurang()" style="width: 7%; height: 5vh; background-color: red; border: none; color: white; border-radius: 5px;"> - </button>
+                    <button id="reset" onclick="reset()" style="width: 15%; height: 5vh; background-color: rgb(35, 35, 35); border: none; color: white; border-radius: 5px;"> Reset </button>
+                    <button id="plus" onclick="tambah()" style="width: 7%; height: 5vh; background-color: green; border: none; color: white; border-radius: 5px;"> + </button>
+                </div>
+            </div>
+            <div class="kotak">
+                <div class="atas-kotak">
+                    <h2>Counter 2</h2>
+                </div>
+                <div class="number">
+                    <h1 id="numberDua">A0</h1>
+                </div>
+                <div class="bawah-kotak"> 
+                    <button id="minus" onclick="kurangDua()" style="width: 7%; height: 5vh; background-color: red; border: none; color: white; border-radius: 5px;"> - </button>
+                    <button id="reset" onclick="resetDua()" style="width: 15%; height: 5vh; background-color: rgb(35, 35, 35); border: none; color: white; border-radius: 5px;"> Reset </button>
+                    <button id="plus" onclick="tambahDua()" style="width: 7%; height: 5vh; background-color: green; border: none; color: white; border-radius: 5px;"> + </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        let number = 0;
+
+        function ubahTampilan(){
+            document.getElementById('number').textContent = 'D' + number;
+            document.getElementById('plus').disabled = number === 10;
+            document.getElementById('minus').disabled = number === 1;
+        }
+        function tambah(){
+            number++;
+            ubahTampilan();
+        }
+        function kurang(){
+            number--;
+            ubahTampilan();
+        }
+        function kurang(){
+            if(number > 0){
+                number--;
+                ubahTampilan();
+            }
+        }
+        function reset(){
+            number = '0'
+            ubahTampilan();
+        }
+
+        let numberDua = 1;
+
+        function ubahTampilanDua(){
+            document.getElementById('numberDua').textContent = 'A' + numberDua;
+            document.getElementById('plusDua').disabled = numberDua === 10;
+            document.getElementById('minusDua').disabled = numberDua === 1;
+        }
+        function tambahDua(){
+            numberDua++;
+            ubahTampilanDua();
+        }
+        function kurangDua(){
+            numberDua--;
+            ubahTampilanDua();
+        }
+        function kurangDua(){
+            if(numberDua > 0){
+                numberDua--;
+                ubahTampilanDua();
+            }
+        }
+        function resetDua(){
+            numberDua = '0';
+            ubahTampilanDua();
+        }
+    </script>
+</body>
+</html>

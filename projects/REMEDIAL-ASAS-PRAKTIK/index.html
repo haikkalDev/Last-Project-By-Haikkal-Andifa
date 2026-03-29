@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+        }
+        .kotak-container{
+            width: 70%;
+            height: 70vh;
+            background: linear-gradient(blue,black);
+            border-radius: 10px;
+        }
+        .text-container{
+            width: 100%;
+            height: 10vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .textarea-container{
+            width: 100%;
+            height: 40vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .counter-container{
+            width: 100%;
+            height: 10vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5%;
+            color: white;
+        }
+        @media(max-width:500px){
+            .kotak-container{
+                width: 90%;
+            }
+            .textarea-container{
+                width: 90%;
+                margin-left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="kotak-container">
+        <div class="container">
+        <div class="text-container">
+            <h2>Real-Time Character Counter</h2>
+        </div>
+        <div class="textarea-container">
+            <textarea
+            id="textarea"
+            class="textarea"
+            placeholder=" Please write your text here..."
+            maxlength="50"
+            cols="100"
+            rows="10"
+            ></textarea>
+        </div>
+        <div class="counter-container">
+            <p>
+                Total Character:
+                <span class="total-counter" id="total-counter"></span>
+            </p>
+            <p>
+                Remaining :
+                <span class="remaining-counter" id="remaining-counter"></span>
+            </p>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

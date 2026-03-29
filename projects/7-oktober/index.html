@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color: white;">Top Warna Yang Paling Disukai</h1>
+    <div class="box" style="background-color: blue;"><h2>Biru</h2></div>
+    <div class="box" style="background-color: red;"><h2>Merah</h2></div>
+    <div class="box" style="background-color: white; color: black;"><h2>Putih</h2></div>
+    <div class="box" style="background-color: black;"><h2>Hitam</h2></div>
+    <div class="box" style="background-color: green;"><h2>Hijau</h2></div>
+    <div class="box" style="background-color: purple;"><h2>Ungu</h2></div>
+    <div class="box" style="background-color: yellow;"><h2>Kuning</h2></div>
+    <div class="box" style="background-color: gray;"><h2>Gray</h2></div>
+    <div class="box" style="background-color: orange;"><h2>Oranye</h2></div>
+    <div class="box" style="background-color: green;"><h2>Hijau Tosca</h2></div>
+    <div class="box" style="background-color: coral;"><h2>Cream</h2></div>
+    <div class="box" style="background-color: lightblue;"><h2>Biru Muda</h2></div>
+    <div class="box" style="background-color: chocolate;"><h2>Coklat</h2></div>
+    <div class="box" style="background-color: aqua;"><h2>Aqua</h2></div>
+    <div class="box" style="background-color: khaki;"><h2>Khaki</h2></div>
+
+    <script>
+        const boxes = document.querySelectorAll('.box')
+
+        window.addEventListener('scroll',chekBoxes)
+
+        chekBoxes()
+
+        function chekBoxes(){
+            const triggerButton = window.innerHeight / 4 * 4
+            boxes.forEach(box => {
+                const boxTop = box.getBoundingClientRect().top
+
+                if(boxTop < triggerButton){
+                    box.classList.add('show')
+                }else{
+                    box.classList.remove('show')
+                }
+            })
+        }
+    </script>
+</body>
+</html>

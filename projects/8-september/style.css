@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.atas{
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bawah{
+    width: 100%;
+    height: 76vh;
+    display: flex;
+    justify-content: center;
+}
+.tengah{
+    width: 90%;
+    height: 76vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+.kotak{
+    width: 40%;
+    height: 60vh;
+    background-color: rgb(181, 250, 249);
+    border-radius: 5px;
+}
+.kotak:hover{
+    border: 1px solid blue;
+}
+.atas-kotak{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.number{
+    width: 100%;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+.bawah-kotak{
+    width: 100%;
+    height: 14vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+}
+
+@media(max-width:667px){
+    .atas{
+        width: 100%;
+        text-align: center;
+    }
+    .tengah{
+        width: 100%;
+        height: 140vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .kotak{
+        width: 90%;
+    }
+}

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konversi Berat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="utama">
+        <div class="tengah">
+            <div class="atas">
+                <h2>KONVERSI SATUAN BERAT BY HAIKKAL</h2>
+            </div>
+            <div class="bawah">
+                <div class="kiri">
+                    <div class="tengah1">
+                        <div class="pertama">
+                            <h4>Masukkan Angka Awal</h4>
+                        </div>
+                        <div class="kedua">
+                            <input type="number" id="ang1" placeholder="Masukkan angka">
+                        </div>
+                        <div class="ketiga" style="margin-top: 20px;">
+                            <h4>Masukkan Tujuan Awal</h4>
+                        </div>
+                        <div class="keempat">
+                           <select name="" id="awal">
+                                <option value="kg">Kilogram</option>
+                                <option value="hg">Hektogram</option>
+                                <option value="dk">Dekagram</option>
+                                <option value="g">gram</option>
+                                <option value="dg">Decigram</option>
+                                <option value="cg">Centigram</option>
+                                <option value="mg">Miligram</option>
+                            </select>
+
+                        </div>
+                        <div class="kelima" style="margin-top: 20px;">
+                            <h4>Masukkan Tujuan Konversi</h4>
+                        </div>
+                        <div class="keenam">
+                             </select>
+                                <select name="" id="tujuan">
+                                <option value="kg" >Kilogram</option>
+                                <option value="hg">Hektogram</option>
+                                <option value="dk">Dekagram</option>
+                                <option value="g">gram</option>
+                                <option value="dg">Decigram</option>
+                                <option value="cg">Centigram</option>
+                                <option value="mg">Miligram</option>
+                            </select>
+                        </div>
+                        <div class="ketujuh">
+                            <button onclick="hitung()" style="margin-top: 30px; ">Hitung</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="kanan">
+                   <div class="atas1">
+                      <h3 style="margin-bottom: 330px;">Hasil Konversi<br></h3>
+                   </div>
+                   <span id="hasil" style="font-size: 20px; margin-bottom: 140px;"></span>
+                   <div class="bawah1">
+                     <h3 style="margin-bottom: 330px;"><br><span id="hasil" style="font-size: 50px; "></span></h3>
+                   </div>
+                </div>
+            </div>
+        </div>
+    <script>
+        function hitung(){
+            let angka1 = parseFloat(document.getElementById('ang1').value);
+            let awal = document.getElementById('awal').value;
+            let tujuan = document.getElementById('tujuan').value;
+            console.log(angka1 +awal + tujuan)
+            if(awal === 'kg'){
+                if(tujuan === 'hg'){
+                    jumlah = angka1 * 10;
+                    text = ' hektogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dk'){
+                    jumlah = angka1 * 100;
+                    text = ' dekagram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'g'){
+                    jumlah = angka1 * 1000;
+                    text = ' gram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dg'){
+                    jumlah = angka1 * 10000;
+                    text = ' decigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'cg'){
+                    jumlah = angka1 * 100000;
+                    text = ' centigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'mg'){
+                    jumlah = angka1 * 1000000;
+                    text = ' miligram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+            }
+            if(awal === 'hg'){
+                if(tujuan === 'kg'){
+                    jumlah = angka1 / 10;
+                    text = ' kilogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dk'){
+                    jumlah = angka1 * 10;
+                    text = ' dekagram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'g'){
+                    jumlah = angka1 * 100;
+                    text = ' gram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dg'){
+                    jumlah = angka1 * 1000;
+                    text = ' decigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'cg'){
+                    jumlah = angka1 * 10000;
+                    text = ' centigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'mg'){
+                    jumlah = angka1 * 100000;
+                    text = ' miligram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+            }
+             if(awal === 'dk'){
+                if(tujuan === 'kg'){
+                    jumlah = angka1 / 100;
+                    text = ' kilogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'hg'){
+                    jumlah = angka1 / 10;
+                    text = ' hektogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'g'){
+                    jumlah = angka1 * 10;
+                    text = ' gram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dg'){
+                    jumlah = angka1 * 100;
+                    text = ' decigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'cg'){
+                    jumlah = angka1 * 1000;
+                    text = ' centigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'mg'){
+                    jumlah = angka1 * 10000;
+                    text = ' gram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+            }
+             if(awal === 'g'){
+                if(tujuan === 'kg'){
+                    jumlah = angka1 / 1000;
+                    text = ' kilogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'hg'){
+                    jumlah = angka1 / 100;
+                    text = ' hektogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dk'){
+                    jumlah = angka1 / 10;
+                    text = ' dekagram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dg'){
+                    jumlah = angka1 * 10;
+                    text = ' decigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'cg'){
+                    jumlah = angka1 * 100;
+                    text = ' centigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'mg'){
+                    jumlah = angka1 * 1000;
+                    text = ' miligram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                } 
+            }
+            if(awal === 'dg'){
+                if(tujuan === 'kg'){
+                    jumlah = angka1 / 10000;
+                    text = ' kilogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'hg'){
+                    jumlah = angka1 / 1000;
+                    text = ' hektogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dk'){
+                    jumlah = angka1 / 100;
+                    text = ' dekagram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'g'){
+                    jumlah = angka1 / 10;
+                    text = ' gram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'cg'){
+                    jumlah = angka1 * 10;
+                    text = ' centigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'mg'){
+                    jumlah = angka1 * 100;
+                    text = ' miligram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                } 
+            }
+            if(awal === 'cg'){
+                if(tujuan === 'kg'){
+                    jumlah = angka1 / 100000;
+                    text = ' kilogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'hg'){
+                    jumlah = angka1 / 10000;
+                    text = ' hektogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dk'){
+                    jumlah = angka1 / 1000;
+                    text = ' dekagram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'g'){
+                    jumlah = angka1 / 100;
+                    text = ' decigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dg'){
+                    jumlah = angka1 / 10;
+                    text = ' decigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'mg'){
+                    jumlah = angka1 * 10;
+                    text = ' miligram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                } 
+            }
+            if(awal === 'mg'){
+                if(tujuan === 'kg'){
+                    jumlah = angka1 / 1000000;
+                    text = ' kilogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'hg'){
+                    jumlah = angka1 / 100000;
+                    text = ' hektogram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dk'){
+                    jumlah = angka1 / 10000;
+                    text = ' dekagram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'g'){
+                    jumlah = angka1 / 1000;
+                    text = ' gram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'dg'){
+                    jumlah = angka1 / 100;
+                    text = ' decigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                }
+                if(tujuan === 'cg'){
+                    jumlah = angka1 / 10;
+                    text = ' centigram'
+                    document.getElementById('hasil').innerHTML = jumlah + text;
+                } 
+            }
+        }
+    </script>
+</body>
+</html>
